@@ -1,0 +1,7 @@
+{
+    "name": "adssu/clearance-api",
+    "description": "ADSSU Clearance System API",
+    "require": {
+        "php": ">=8.0"
+    }
+}
